@@ -88,7 +88,7 @@ export const volumeOps: INodeProperties[] = [
 			{ name: 'Read-Write (Rw)', value: 'rw' },
 			{ name: 'Read-Only (Ro)', value: 'ro' },
 		],
-		description: 'Whether bound agents may write to the volume. Read-only volumes are enforced by the substrate (and honoured even by the Bashbox sandbox).',
+		description: 'Whether bound agents may write to the volume. Read-only volumes are enforced by the substrate.',
 	},
 
 	// ---- Get / Delete / Purge: existing volume name (dropdown) ----
