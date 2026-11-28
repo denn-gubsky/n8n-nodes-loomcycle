@@ -172,7 +172,7 @@ export const agentDefOps: INodeProperties[] = [
 			show: { resource: ['agentDef'], operation: ['create', 'fork'], agentProvider: ['code-js'] },
 		},
 		description:
-			'The loomcycle host must run with `LOOMCYCLE_CODE_AGENTS_ENABLED=1` or registration is refused. Inline code is operator-trust (same posture as the Bash tool), compiled at create, and capped at ~256 KB. Leave the model unset in the Overlay JSON.',
+			'The loomcycle host must run with `LOOMCYCLE_CODE_AGENTS_ENABLED=1` or registration is refused. Inline code is operator-trust, compiled at create, and capped at ~256 KB. Leave the model unset in the Overlay JSON.',
 	},
 
 	// ---- Overlay JSON (Create / Fork) ----

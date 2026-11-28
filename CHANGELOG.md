@@ -2,6 +2,12 @@
 
 All notable changes to `n8n-nodes-loomcycle` are documented here. Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); the project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Changed
+
+- Dropped three mentions of loomcycle's Bash tool and Bashbox sandbox, which loomcycle v1.172.0 removed: the Volume node's access-mode help, the Agent Def code-agent hint and the README's code-agents section. Text only.
+
 ## [4.6.0] — 2026-10-15
 
 **Minor release.** Phase 6, the last phase of the v1.113 catch-up: n8n as the policy behind a loomcycle hook. **37 nodes.**
